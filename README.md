@@ -1,0 +1,2 @@
+# NewRepositoryForGitBash
+for git bash
